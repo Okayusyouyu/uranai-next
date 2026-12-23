@@ -1,6 +1,6 @@
 /* コラムのランキング表示（最新・人気で共用）。番号＋サムネ＋タイトル。 */
 import Link from 'next/link';
-import { thumbFor } from '../../lib/supabase';
+import { thumbFor } from '../../lib/articles';
 
 export default function ColumnRanking({ title, items, children }) {
   return (

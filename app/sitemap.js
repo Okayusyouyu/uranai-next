@@ -1,7 +1,6 @@
-import { getArticles } from '../lib/supabase';
+import { getArticles } from '../lib/articles';
 import { ORDER } from '../lib/hachimon';
 
-export const revalidate = 3600;
 
 const SITE =
   process.env.NEXT_PUBLIC_SITE_URL ||

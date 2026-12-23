@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getArticle, getArticles, thumbFor } from '../../../lib/supabase';
+import { getArticle, getArticles, thumbFor } from '../../../lib/articles';
 import PromoCoconala from '../../components/PromoCoconala';
 import KaiunGoods from '../../components/KaiunGoods';
 
-export const revalidate = 600; // ISR：保険。公開時は /api/revalidate で即時反映
+export const dynamicParams = false; // 記事はビルド時に確定。存在しないslugは404
 
 const SITE =
   process.env.NEXT_PUBLIC_SITE_URL ||
